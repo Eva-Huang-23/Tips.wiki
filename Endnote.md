@@ -1,0 +1,35 @@
+# 各种参考文献格式下载
+***
+
+教程网页：https://blog.csdn.net/zhengmingtoh/article/details/7383109 
+
+以下官网下载不同类型的.ens文件放到所在的styles文件夹里：
+
+https://www.endnote.com/style_download/chinese-standard-gb-t7114-author-year/ 
+
+## 格式1：Chinese Standard GBT7714 (Author-Year)
+
+官网上下载的style：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/db68ea50-04c9-4639-82ab-2fe6dc0745de)
+
+## 格式2：Chinese Standard GBT7714 (numeric)
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/483f1cc0-efc9-4de9-acf2-7a30c5adbdc3)
+
+# 编辑endnote的输出得到自己想要的格式：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/a3285085-83ee-4e8a-83bb-49dffea21ec2)
+
+在temple里进行模板参考文献格式不同type的修改，
+如果变量对应于type中的已存在变量就会调用填写的值，若不对应，这会直接显示为字符格式：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/7e502cdc-36c6-4679-85b6-2f852e3c8c80)
+
+两个“|”会把中间存在的字符完全显示在输出中，如
+|doi:DOI|不管有没有“DOI”的值，都会显示为doi:XXX
+|doi:DOI会显示为有“DOI”时doi:XXX，没有“DOI”时则不显示
+“°”表示空格
+
+## word中编辑输出格式
+
