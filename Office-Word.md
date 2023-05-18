@@ -1,5 +1,7 @@
-# 字体样式
+# 字体样式与显示
 ***
+
+## 样式修改
 
 创建不同字体样式，以便后续的格式统一，就无需手动一次次修改：
 
@@ -8,6 +10,22 @@
 注意，“插入题注”可能会产生专有的题注样式，但是在书写中中英文题注的要求是不一样的，因此需要重新创建新的中英文样式：
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/e425fb06-a0f4-4ba8-875d-63033575e7e6)
+
+## 延续上行但显示换行
+
+一般在段前段后有操作的的文字，换行后格式就变化了：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/1400e9c1-a379-4be2-b9de-bec0c2318196)
+
+但是有时想要延续同一段额格式不变，但内容实现换行，使用“shift+enter”之后使得延续了上一行，但是显示是换行了：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/a78c0d4b-7823-41d4-be5c-e811a6d8484b)
+
+## 实际换行但显示延续上行不变
+
+先enter，再在原位置处ctrl+alt+enter，就会出现换行符号，但是内容并没有换：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/f559455c-9c37-4631-8b99-108423cba2e2)
 
 # 公式
 ***
