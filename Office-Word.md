@@ -12,7 +12,7 @@
 # 公式
 ***
 
-## 1、长公式对齐
+## 长公式对齐
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/d8aa7901-c6f1-4d85-b8d4-30ec3b9e1940)
 
@@ -51,3 +51,43 @@
 5、这样下次可以直接在“公式”里插入，且自动编号。
 
 6、选中文档，按“F9”键实现全域的编号更新。
+
+## 公式居中，但编号右端对齐，且交叉引用
+
+创建新样式，并在样式里设置制表位（即tab键）。
+
+第一处制表符的位置选择当前页面居中，第二处选择当前页面最右端（在“布局”中看当前页边距）：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/719ed9b0-8427-46de-80ae-487bb9bcee78)
+
+标准A4（210mm×297mm）的宽度是21cm，于是计算出居中位置和右端位置：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/bd595cf3-b81a-4180-82a2-4803665b83da)
+
+计算出的数值为厘米，在输入时带单位出入自动换算为字符数：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/f02d7c28-4f0e-4b30-9c4a-24d1291cac9e)
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/fb628072-4302-4337-8cf9-d836f43ae8e6)
+
+然后在公式前键入“tab”：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/64a0baf8-4e82-48eb-a0e6-4fe8fb4b7022)
+
+再在序号前二次键入“tab”即可：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/4f9a31ad-5899-456f-bd05-e52d8e7f2aba)
+
+但是此时的交叉引用过程中会把公式整体也显示在引用处，仅引用标签和编号也无济于事：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/710ddd6f-c2af-4a3e-bd9e-3ae393efa930)
+
+故需要将编号放置在第二行，并用到样式分隔符：“ctrl+alt+enter”使其显示在一行，如下：
+
+enter：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/3f7cf64e-cfcb-4ea3-879d-9198823a8960)
+
+ctrl+alt+enter：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/6bdf1995-e2cc-40fa-9154-44e9d23cf2af)
