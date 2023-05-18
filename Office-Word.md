@@ -11,6 +11,26 @@
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/e425fb06-a0f4-4ba8-875d-63033575e7e6)
 
+## 插入题注与交叉引用
+
+在对图表公式进行编号之后，使用交叉引用进行标注在文中的显示:
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/0b9448be-65ef-4c2d-a528-8ba380ae7de1)
+
+选择引用内容得到想要效果:
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/0eef6e25-db72-4d0a-aaf1-ca0168ef55e7)
+
+## 链接代码格式
+
+某些时候文档中链接内容会变化成超链接代码，而不是显示文字：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/43b6cc66-1dec-4714-b807-56df52c0dec6)
+
+通过“winds”+“alt”+“F9”来切换代码格式：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/18317592-59d9-4df5-9412-8c545c4a8738)
+
 ## 延续上行格式但显示换行
 
 一般在段前段后有操作的的文字，换行后格式就变化了：
