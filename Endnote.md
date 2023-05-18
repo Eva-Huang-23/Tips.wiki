@@ -18,6 +18,7 @@ https://www.endnote.com/style_download/chinese-standard-gb-t7114-author-year/
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/483f1cc0-efc9-4de9-acf2-7a30c5adbdc3)
 
 # 编辑endnote的输出得到自己想要的格式：
+***
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/a3285085-83ee-4e8a-83bb-49dffea21ec2)
 
@@ -27,9 +28,22 @@ https://www.endnote.com/style_download/chinese-standard-gb-t7114-author-year/
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/7e502cdc-36c6-4679-85b6-2f852e3c8c80)
 
 两个“|”会把中间存在的字符完全显示在输出中，如
+
 |doi:DOI|不管有没有“DOI”的值，都会显示为doi:XXX
+
 |doi:DOI会显示为有“DOI”时doi:XXX，没有“DOI”时则不显示
+
 “°”表示空格
 
-## word中编辑输出格式
+#  word中编辑输出格式
+***
+
+在样式里选择endnote的格式进行编辑即可达到所需效果：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/4882bd44-0f4a-489c-947d-21db0ec15ac2)
+
+# 文件中参考文献显示位置
+***
+
+只要把当前插入文献时的文档末尾当作结尾，再在文献引用条例出现后续写的内容中出现的文献条例依然会出现在此处。
 
