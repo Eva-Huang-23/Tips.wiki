@@ -14,4 +14,5 @@
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/b412621b-0281-423f-94d7-24757b7db938)
 点击期刊链接中的来源，即可查看：
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/1ad778f4-c69b-446d-b211-b78d04dab2e6)
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/86fae88d-2626-4097-8a6f-9f95d81fd53d)
 
