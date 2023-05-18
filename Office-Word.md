@@ -11,7 +11,7 @@
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/e425fb06-a0f4-4ba8-875d-63033575e7e6)
 
-## 延续上行但显示换行
+## 延续上行格式但显示换行
 
 一般在段前段后有操作的的文字，换行后格式就变化了：
 
@@ -21,7 +21,7 @@
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/a78c0d4b-7823-41d4-be5c-e811a6d8484b)
 
-## 实际换行但显示延续上行不变
+## 实际换行但显示延续上行格式不变
 
 先enter，再在原位置处ctrl+alt+enter，就会出现换行符号，但是内容并没有换：
 
