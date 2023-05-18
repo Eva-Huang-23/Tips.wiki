@@ -129,3 +129,11 @@ enter：
 ctrl+alt+enter：
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/6bdf1995-e2cc-40fa-9154-44e9d23cf2af)
+
+## 图片的清晰度显示
+
+默认的word里插入图片会进行压缩，图片会变得不清楚，需要进行高级设置：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/ee030e79-8345-45c7-afe9-bc5607eb4dda)
+
+而且每一份文档都得单独重新进行设置。
