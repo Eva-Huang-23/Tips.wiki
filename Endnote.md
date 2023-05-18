@@ -35,20 +35,20 @@ https://www.endnote.com/style_download/chinese-standard-gb-t7114-author-year/
 
 “°”表示空格
 
-#  word中编辑输出格式
+#  word中显示
 ***
+
+## 编辑输出格式
 
 在样式里选择endnote的格式进行编辑即可达到所需效果：
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/4882bd44-0f4a-489c-947d-21db0ec15ac2)
 
-# word文件中参考文献显示位置
-***
+## word文件中参考文献显示位置
 
 只要把当前插入文献时的文档末尾当作结尾，再在文献引用条例出现后续写的内容中出现的文献条例依然会出现在此处。
 
-# word文件中参考文献格式显示
-***
+## word文件中参考文献格式显示
 
 正常情况下，插入参考文献会按照给定的格式显示：
 
