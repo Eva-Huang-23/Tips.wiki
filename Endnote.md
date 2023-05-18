@@ -42,8 +42,23 @@ https://www.endnote.com/style_download/chinese-standard-gb-t7114-author-year/
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/4882bd44-0f4a-489c-947d-21db0ec15ac2)
 
-# 文件中参考文献显示位置
+# word文件中参考文献显示位置
 ***
 
 只要把当前插入文献时的文档末尾当作结尾，再在文献引用条例出现后续写的内容中出现的文献条例依然会出现在此处。
+
+# word文件中参考文献格式显示
+***
+
+正常情况下，插入参考文献会按照给定的格式显示：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/d18bb8df-42e4-4113-bce5-1b6a81afe398)
+
+但是有些时候ta会出现中括号形式：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/1cc2e258-76f2-4db5-854f-e1cd8d5a3fef)
+
+这是因为endnote的文献格式被关掉了，选择on即可：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/27991f79-7e86-4f9a-b41b-863ef303cbbf)
 
