@@ -44,12 +44,24 @@ passwd：姓英文名
 
 IP：159.226.234.10
 port：47240
-user：hzhang0x（hzhang01、hzhang02、hzhang03可用，使用时会把在线的用户挤下来） 
-passwd：Hzhang123
+user：h导姓0x（h导姓01、h导姓02、h导姓03可用，使用时会把在线的用户挤下来） 
+passwd：H导姓123
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/ba2ebef2-954b-4363-b668-19ae890c9ad8)
+
 
 然后使用SSH远程登录节点IP
 
-IP：10.64.201.x（10.64.201.1）
-user：*ing
-passwd：姓英文名
+IP：10.64.201.x（目前10.64.201.1可用）
+user：h导姓0x（目前h导姓01可登录）
+passwd：h导姓123
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/dc317137-db88-41b0-b283-e1f791293d44)
+
+或者使用大气所老师账号：
+
+user：姓jr
+passwd：imissyou925
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/7edd177c-71d5-4bb7-b6ef-bfa443a1d869)
 
