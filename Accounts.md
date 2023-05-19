@@ -7,6 +7,8 @@
 
 可直接在Windows的cmd窗口登入：
 
+ssh 用户名@计算集群的地址（域名、IP地址等）
+
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/367d013f-8977-4e86-bae3-77e4c81b1edb)
 
 
@@ -18,9 +20,17 @@
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/8f5154be-2eaa-4bf8-999d-0072cfdec577)
 
-2、学校服务器
+2、实验室计算集群
 
-3、浪潮服务器
+IP：124.17.4.220
+user：*ing
+passwd：学校2023
+
+3、新购入浪潮服务器节点
+
+登录实验室计算集群之后，再再登录的用户中登录计算节点：
+
+
 
 4、寰服务器
 
