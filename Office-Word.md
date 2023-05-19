@@ -1,4 +1,4 @@
-# 字体样式与显示
+# 字体
 ***
 
 ## 样式修改
@@ -130,10 +130,20 @@ ctrl+alt+enter：
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/6bdf1995-e2cc-40fa-9154-44e9d23cf2af)
 
-## 图片的清晰度显示
+# 图片
+***
+
+## 图片清晰度显示
 
 默认的word里插入图片会进行压缩，图片会变得不清楚，需要进行高级设置：
 
 ![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/ee030e79-8345-45c7-afe9-bc5607eb4dda)
 
 而且每一份文档都得单独重新进行设置。
+
+## 图片大小
+
+双击图片即可直接调动图片格式，进行宽高的调整：
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/de3cbb8c-558b-43d3-b2ab-89c32b368b6f)
+
