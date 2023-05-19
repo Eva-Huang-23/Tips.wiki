@@ -30,8 +30,26 @@ passwd：学校2023
 
 登录实验室计算集群之后，再再登录的用户中登录计算节点：
 
-
+IP：10.2.102.120
+user：*ing
+passwd：姓英文名
 
 4、寰服务器
 
+首先需要链接VPN，使用如下软件：
+
+下载网址：https://dell-r610-119-27.iap.ac.cn/secoclient.zip
+
+![image](https://github.com/Eva-Huang-23/Tips/assets/68598488/9b83743a-81fc-4fb3-aa5a-35f4e0b4ec1e)
+
+IP：159.226.234.10
+port：47240
+user：hzhang0x（hzhang01、hzhang02、hzhang03可用，使用时会把在线的用户挤下来） 
+passwd：Hzhang123
+
+然后使用SSH远程登录节点IP
+
+IP：10.64.201.x（10.64.201.1）
+user：*ing
+passwd：姓英文名
 
